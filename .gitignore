@@ -1,0 +1,19 @@
+# Cache e arquivos temporários do Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Ambiente virtual
+.venv
+
+# Configurações locais do editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
